@@ -8,7 +8,6 @@ import io.grpc.Server;
 import io.grpc.ServerBuilder;
 import io.grpc.stub.StreamObserver;
 
-/** Minimal Greeter server for the interview. Run with: ./gradlew :server:run */
 public class HelloServer {
 
     private static final int PORT = 50051;

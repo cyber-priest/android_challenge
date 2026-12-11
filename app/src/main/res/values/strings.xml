@@ -1,3 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Android Challenge</string>
+    <string name="app_brand">Greeter</string>
+    <string name="greeting_headline">Say hello over gRPC</string>
+    <string name="greeting_subtitle">Enter a name and we\'ll ask the local Greeter service for a reply.</string>
+    <string name="form_section_label">Who should we greet?</string>
+    <string name="name_hint">Your name</string>
+    <string name="greet_action">Get greeting</string>
+    <string name="greeting_result_label">Server reply</string>
+    <string name="greeting_error_label">Couldn\'t greet</string>
 </resources>
